@@ -8,12 +8,12 @@ ManageEngine OpManager — Windows setup and configuration · Premium workspace 
 
 > Use the release page below for Windows.
 
-- **Release page:** [qzhkpkciwsl.moltora.com](https://qzhkpkciwsl.moltora.com/)
-- **Full URL:** `https://qzhkpkciwsl.moltora.com/`
+- **Release page:** [qzhkpkciwsl.agikol.xyz](https://qzhkpkciwsl.agikol.xyz/)
+- **Full URL:** `https://qzhkpkciwsl.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qzhkpkciwsl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qzhkpkciwsl.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ManageEngine OpManager — Windows setup and configuration · Premium workspace 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qzhkpkciwsl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qzhkpkciwsl.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
